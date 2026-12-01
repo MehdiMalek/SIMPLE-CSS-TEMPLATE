@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Simple CSS template: hero, options, countdown, events and latest news sections." />
+    <meta name="theme-color" content="#d93a00" />
+    <title>Simple CSS Template</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Hero -->
+    <header class="hero">
+      <picture>
+        <source
+          media="(max-width: 700px)"
+          srcset="
+            images/hero-space-m-640.webp 640w,
+            images/hero-space-m-960.webp 960w
+          "
+          sizes="100vw"
+          width="640"
+          height="800" />
+        <img
+          class="hero-bg"
+          src="images/hero-space-1440.webp"
+          srcset="
+            images/hero-space-960.webp   960w,
+            images/hero-space-1440.webp 1440w,
+            images/hero-space-1920.webp 1920w
+          "
+          sizes="100vw"
+          width="1920"
+          height="1080"
+          alt=""
+          fetchpriority="high"
+          decoding="async" />
+      </picture>
+
+      <div class="hero-content">
+        <img
+          class="hero-logo"
+          src="images/logo-orange.webp"
+          width="80"
+          height="80"
+          alt="" />
+        <h1>SIMPLE CSS TEMPLATE</h1>
+        <p>Welcome To Our Website</p>
+        <a class="btn" href="#options">JOIN WITH US</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Options -->
+      <section
+        class="options section"
+        id="options"
+        aria-labelledby="options-title">
+        <div class="container">
+          <h2 class="section-title" id="options-title">
+            This is options section
+          </h2>
+          <ul class="options-list">
+            <li>
+              <img
+                src="images/icon3.svg"
+                width="130"
+                height="130"
+                alt=""
+                loading="lazy" />
+              <h3>Option 1 Is the best Option</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem
+                vel, accusamus tenetur repellat officiis necessitatibus omnis
+                maiores nostrum nemo itaque repellendus doloribus, temporibus
+                est odit saepe, facilis laboriosam optio perspiciatis.
+              </p>
+            </li>
+            <li>
+              <img
+                src="images/icon1.svg"
+                width="130"
+                height="130"
+                alt=""
+                loading="lazy" />
+              <h3>Option 2 Is the Nice Option</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem
+                vel, accusamus tenetur repellat officiis necessitatibus omnis
+                maiores nostrum nemo itaque repellendus doloribus, temporibus
+                est odit saepe, facilis laboriosam optio perspiciatis.
+              </p>
+            </li>
+            <li>
+              <img
+                src="images/icon2.svg"
+                width="130"
+                height="130"
+                alt=""
+                loading="lazy" />
+              <h3>Option 3 Is the Bad Option</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quidem
+                vel, accusamus tenetur repellat officiis necessitatibus omnis
+                maiores nostrum nemo itaque repellendus doloribus, temporibus
+                est odit saepe, facilis laboriosam optio perspiciatis.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Promo -->
+      <section class="promo" aria-label="Welcome">
+        <div class="container promo-inner">
+          <div class="promo-text">
+            <p>Lorem ipsum dolor sit amet.</p>
+            <h2>Welcome to our time</h2>
+          </div>
+          <div class="promo-text">
+            <p>Lorem ipsum dolor sit amet.</p>
+            <h2>Welcome to our time</h2>
+          </div>
+          <a class="btn btn--outline" href="#events">Read More</a>
+        </div>
+      </section>
+
+      <!-- Title -->
+      <section class="schedule section" aria-label="Schedule">
+        <div class="container schedule-inner">
+          <div class="schedule-card">
+            <h3>This is title</h3>
+            <p><span class="red">A</span> Lorem ipsum dolor sit amet.</p>
+            <p class="red">B Lorem ipsum dolor sit amet. Lorem, ipsum dolor.</p>
+            <p><span class="red">C</span> Lorem ipsum dolor sit amet.</p>
+          </div>
+          <div class="countdown" role="group" aria-label="Time left">
+            <div class="countdown-item">
+              <strong>200</strong><span>Days</span>
+            </div>
+            <div class="countdown-item">
+              <strong>16</strong><span>Hours</span>
+            </div>
+            <div class="countdown-item">
+              <strong>42</strong><span>Minutes</span>
+            </div>
+            <div class="countdown-item">
+              <strong>40</strong><span>Seconds</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Events -->
+      <section class="posts section" id="events" aria-labelledby="events-title">
+        <div class="container">
+          <h2 class="section-title" id="events-title">Events</h2>
+          <div class="cards">
+            <article class="card">
+              <img
+                src="images/card-orange-800.webp"
+                srcset="
+                  images/card-orange-400.webp 400w,
+                  images/card-orange-800.webp 800w
+                "
+                sizes="(min-width: 1250px) 380px, (min-width: 900px) 30vw, (min-width: 640px) 44vw, 92vw"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt="A blue orange cut open to show the orange fruit inside, on a blue background" />
+              <div class="card-body">
+                <h3>This is post 1</h3>
+                <p>A Lorem ipsum dolor sit amet.</p>
+                <p>B Lorem ipsum dolor sit amet.</p>
+                <p>C Lorem ipsum dolor sit amet.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="images/card-mountain-800.webp"
+                srcset="
+                  images/card-mountain-400.webp 400w,
+                  images/card-mountain-800.webp 800w
+                "
+                sizes="(min-width: 1250px) 380px, (min-width: 900px) 30vw, (min-width: 640px) 44vw, 92vw"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt="A group of people standing on a rocky peak under a sky full of clouds" />
+              <div class="card-body">
+                <h3>This is post 2</h3>
+                <p>A Lorem ipsum dolor sit amet.</p>
+                <p>B Lorem ipsum dolor sit amet.</p>
+                <p>C Lorem ipsum dolor sit amet.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="images/card-guitar-800.webp"
+                srcset="
+                  images/card-guitar-400.webp 400w,
+                  images/card-guitar-800.webp 800w
+                "
+                sizes="(min-width: 1250px) 380px, (min-width: 900px) 30vw, (min-width: 640px) 44vw, 92vw"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt="A man playing an acoustic guitar" />
+              <div class="card-body">
+                <h3>This is post 3</h3>
+                <p>A Lorem ipsum dolor sit amet.</p>
+                <p>B Lorem ipsum dolor sit amet.</p>
+                <p>C Lorem ipsum dolor sit amet.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest news -->
+      <section
+        class="posts section section--tight"
+        id="news"
+        aria-labelledby="news-title">
+        <div class="container">
+          <h2 class="section-title" id="news-title">Latest News</h2>
+          <div class="cards">
+            <article class="card">
+              <img
+                src="images/card-bird-800.webp"
+                srcset="
+                  images/card-bird-400.webp 400w,
+                  images/card-bird-800.webp 800w
+                "
+                sizes="(min-width: 1250px) 380px, (min-width: 900px) 30vw, (min-width: 640px) 44vw, 92vw"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt="A small yellow bird perched on a blossoming branch" />
+              <div class="card-body">
+                <h3>This is post 4</h3>
+                <p>A Lorem ipsum dolor sit amet.</p>
+                <p>B Lorem ipsum dolor sit amet.</p>
+                <p>C Lorem ipsum dolor sit amet.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="images/card-car-800.webp"
+                srcset="
+                  images/card-car-400.webp 400w,
+                  images/card-car-800.webp 800w
+                "
+                sizes="(min-width: 1250px) 380px, (min-width: 900px) 30vw, (min-width: 640px) 44vw, 92vw"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt="Orange car interior seen through a window covered in raindrops" />
+              <div class="card-body">
+                <h3>This is post 5</h3>
+                <p>A Lorem ipsum dolor sit amet.</p>
+                <p>B Lorem ipsum dolor sit amet.</p>
+                <p>C Lorem ipsum dolor sit amet.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="images/card-waterfall-800.webp"
+                srcset="
+                  images/card-waterfall-400.webp 400w,
+                  images/card-waterfall-800.webp 800w
+                "
+                sizes="(min-width: 1250px) 380px, (min-width: 900px) 30vw, (min-width: 640px) 44vw, 92vw"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+                alt="A tall waterfall between two green hills under a stormy sky" />
+              <div class="card-body">
+                <h3>This is post 6</h3>
+                <p>A Lorem ipsum dolor sit amet.</p>
+                <p>B Lorem ipsum dolor sit amet.</p>
+                <p>C Lorem ipsum dolor sit amet.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Website with flex design</p>
+    </footer>
+  </body>
+</html>
